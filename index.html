@@ -1,0 +1,1199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏃 Running Shoe Scenarios – Multi-Brand 12-Month Guide</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@latest/dist/full.min.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+        body { font-family: 'Inter', sans-serif; background: #0f172a; color: #e2e8f0; scroll-behavior: smooth; }
+        .glass { background: rgba(255,255,255,0.05); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.08); }
+        .shoe-card { transition: all 0.3s ease; }
+        .shoe-card:hover { transform: translateY(-3px); box-shadow: 0 8px 30px rgba(0,0,0,0.3); }
+        .tag { display: inline-block; padding: 2px 10px; border-radius: 9999px; font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }
+        .spring-meter { height: 6px; border-radius: 3px; background: #1e293b; overflow: hidden; }
+        .spring-fill { height: 100%; border-radius: 3px; }
+        .hero-gradient { background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 40%, #2d1b4e 70%, #0f172a 100%); }
+        details summary { cursor: pointer; list-style: none; }
+        details summary::-webkit-details-marker { display: none; }
+        details[open] .chev { transform: rotate(90deg); }
+        .chev { transition: transform 0.2s ease; display: inline-block; }
+        .brand-saucony { border-color: rgba(239,68,68,0.3); }
+        .brand-brooks { border-color: rgba(59,130,246,0.3); }
+        .brand-hoka { border-color: rgba(234,179,8,0.3); }
+        .brand-mix { border-color: rgba(168,85,247,0.3); }
+        .scenario-tab { transition: all 0.2s ease; cursor: pointer; border: 2px solid transparent; }
+        .scenario-tab:hover { background: rgba(255,255,255,0.08); }
+        .scenario-tab.active { border-color: currentColor; background: rgba(255,255,255,0.06); }
+        .badge-keep { background: rgba(34,197,94,0.15); color: #4ade80; border: 1px solid rgba(34,197,94,0.3); }
+        .badge-new { background: rgba(59,130,246,0.15); color: #60a5fa; border: 1px solid rgba(59,130,246,0.3); }
+        .badge-upgrade { background: rgba(249,115,22,0.15); color: #fb923c; border: 1px solid rgba(249,115,22,0.3); }
+        .badge-race { background: rgba(168,85,247,0.15); color: #c084fc; border: 1px solid rgba(168,85,247,0.3); }
+        .badge-retire { background: rgba(107,114,128,0.15); color: #9ca3af; border: 1px solid rgba(107,114,128,0.3); }
+        .condition-met { color: #4ade80; }
+        .condition-warn { color: #fbbf24; }
+        .condition-block { color: #f87171; }
+        .scenario-section { display: none; }
+        .scenario-section.visible { display: block; }
+        .toc-link { transition: all 0.15s ease; }
+        .toc-link:hover { padding-left: 8px; }
+        table { border-collapse: collapse; }
+        th, td { text-align: left; }
+        .check-grid { display: grid; grid-template-columns: 20px 1fr; gap: 4px 8px; align-items: start; }
+    </style>
+</head>
+<body class="min-h-screen">
+
+<!-- ==================== HERO ==================== -->
+<div class="hero-gradient py-14 px-6 text-center relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 15% 50%, #ef4444 0%, transparent 40%), radial-gradient(circle at 50% 50%, #3b82f6 0%, transparent 40%), radial-gradient(circle at 85% 50%, #eab308 0%, transparent 40%);"></div>
+    <div class="relative z-10 max-w-3xl mx-auto">
+        <p class="text-slate-400 font-semibold text-xs tracking-widest uppercase mb-3">Personalised · Multi-Brand · Spring-Force Aligned</p>
+        <h1 class="text-4xl md:text-5xl font-black mb-4 bg-gradient-to-r from-red-400 via-blue-400 to-yellow-400 bg-clip-text text-transparent leading-tight">
+            6 Shoe Progression Scenarios
+        </h1>
+        <p class="text-slate-400 text-base max-w-xl mx-auto mb-5">Brooks · Hoka · Saucony — Different paths for different outcomes. Each scenario has clear assumptions and conditions you must meet.</p>
+        <div class="flex flex-wrap justify-center gap-2 text-xs">
+            <span class="glass px-3 py-1.5 rounded-full text-blue-300">🏃 Brooks Adrenaline GTS 25</span>
+            <span class="glass px-3 py-1.5 rounded-full text-red-300">⚡ Saucony Endorphin Azura</span>
+            <span class="glass px-3 py-1.5 rounded-full text-green-300">🧬 Spring Force Training</span>
+        </div>
+    </div>
+</div>
+
+<div class="max-w-6xl mx-auto px-4 pb-20">
+
+<!-- ==================== YOUR STARTING POINT ==================== -->
+<section class="mt-10 glass rounded-2xl p-6">
+    <h2 class="text-xl font-bold text-white mb-4">📍 Your Starting Point</h2>
+    <div class="grid md:grid-cols-2 gap-4 mb-6">
+        <div class="bg-slate-800/60 rounded-xl p-4">
+            <p class="text-xs text-slate-500 uppercase tracking-wider mb-1">Supported Long Runs</p>
+            <p class="font-bold text-white text-lg">Brooks Adrenaline GTS 25</p>
+            <p class="text-xs text-slate-400 mt-1">Stability · GuideRails® · 12mm drop · ~300g · Your safety net for long runs</p>
+        </div>
+        <div class="bg-slate-800/60 rounded-xl p-4">
+            <p class="text-xs text-slate-500 uppercase tracking-wider mb-1">Faster Runs</p>
+            <p class="font-bold text-white text-lg">Saucony Endorphin Azura</p>
+            <p class="text-xs text-slate-400 mt-1">Plateless daily trainer · PWRRUN PB foam · 8mm drop · 240g · 40mm stack · Feels perfect ✅</p>
+            <p class="text-xs text-green-400 mt-2 font-medium">💡 This is Saucony's premium 2026 daily trainer — springy, lightweight, no plate needed. This tells us a lot about your running mechanics!</p>
+        </div>
+    </div>
+    <div class="bg-purple-900/20 border border-purple-800/30 rounded-xl p-4">
+        <p class="text-sm text-slate-300"><strong class="text-purple-300">🧬 What the Azura reveals about you:</strong> The fact that you run well in a plateless, 8mm-drop, high-stack shoe with PWRRUN PB foam means you already have decent midfoot mechanics and benefit from foam-based energy return. Your spring force is developing — once it's strong enough, plated shoes will supercharge your performance.</p>
+    </div>
+</section>
+
+<!-- ==================== TABLE OF CONTENTS ==================== -->
+<section class="mt-8 glass rounded-2xl p-6">
+    <h2 class="text-lg font-bold text-white mb-4">📋 Choose Your Scenario</h2>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-3">
+        <a href="#scenario-1" class="toc-link block bg-red-900/20 border border-red-800/30 rounded-xl p-4 no-underline hover:bg-red-900/30">
+            <span class="tag bg-red-500/20 text-red-300 border border-red-500/30 mb-2">Scenario 1</span>
+            <p class="font-bold text-white text-sm mt-1">🔴 The Saucony Loyalist</p>
+            <p class="text-xs text-slate-400 mt-1">Stay in the brand you love. Full Endorphin ecosystem.</p>
+        </a>
+        <a href="#scenario-2" class="toc-link block bg-blue-900/20 border border-blue-800/30 rounded-xl p-4 no-underline hover:bg-blue-900/30">
+            <span class="tag bg-blue-500/20 text-blue-300 border border-blue-500/30 mb-2">Scenario 2</span>
+            <p class="font-bold text-white text-sm mt-1">🔵 The Brooks Evolution</p>
+            <p class="text-xs text-slate-400 mt-1">From Adrenaline to Hyperion Elite. Brooks all the way.</p>
+        </a>
+        <a href="#scenario-3" class="toc-link block bg-yellow-900/20 border border-yellow-800/30 rounded-xl p-4 no-underline hover:bg-yellow-900/30">
+            <span class="tag bg-yellow-500/20 text-yellow-300 border border-yellow-500/30 mb-2">Scenario 3</span>
+            <p class="font-bold text-white text-sm mt-1">🟡 The Hoka Comfort Path</p>
+            <p class="text-xs text-slate-400 mt-1">Max cushion + rocker geometry. Protect joints, build speed.</p>
+        </a>
+        <a href="#scenario-4" class="toc-link block bg-purple-900/20 border border-purple-800/30 rounded-xl p-4 no-underline hover:bg-purple-900/30">
+            <span class="tag bg-purple-500/20 text-purple-300 border border-purple-500/30 mb-2">Scenario 4</span>
+            <p class="font-bold text-white text-sm mt-1">🟣 Best-of-Breed Mix</p>
+            <p class="text-xs text-slate-400 mt-1">Cherry-pick the best shoe per role across all 3 brands.</p>
+        </a>
+        <a href="#scenario-5" class="toc-link block bg-teal-900/20 border border-teal-800/30 rounded-xl p-4 no-underline hover:bg-teal-900/30">
+            <span class="tag bg-teal-500/20 text-teal-300 border border-teal-500/30 mb-2">Scenario 5</span>
+            <p class="font-bold text-white text-sm mt-1">🟢 The Cautious Builder</p>
+            <p class="text-xs text-slate-400 mt-1">Slow, injury-proof progression. Stability stays longer.</p>
+        </a>
+        <a href="#scenario-6" class="toc-link block bg-orange-900/20 border border-orange-800/30 rounded-xl p-4 no-underline hover:bg-orange-900/30">
+            <span class="tag bg-orange-500/20 text-orange-300 border border-orange-500/30 mb-2">Scenario 6</span>
+            <p class="font-bold text-white text-sm mt-1">🟠 The Aggressive Racer</p>
+            <p class="text-xs text-slate-400 mt-1">Rapid progression. Carbon plates by month 3. You're all-in.</p>
+        </a>
+    </div>
+</section>
+
+
+<!-- ================================================================ -->
+<!-- SCENARIO 1: SAUCONY LOYALIST -->
+<!-- ================================================================ -->
+<section id="scenario-1" class="mt-14">
+    <div class="flex items-center gap-3 mb-2">
+        <div class="w-10 h-10 rounded-full bg-red-500/20 flex items-center justify-center text-lg">🔴</div>
+        <div>
+            <span class="tag bg-red-500/20 text-red-300 border border-red-500/30">Scenario 1</span>
+            <h2 class="text-2xl font-extrabold text-white mt-1">The Saucony Loyalist</h2>
+        </div>
+    </div>
+    <p class="text-slate-400 text-sm ml-13 mb-6">The Azura fits perfectly → stay within the Saucony Endorphin ecosystem. Familiar last shape, consistent sizing, progressive tech levels.</p>
+
+    <!-- Assumptions -->
+    <div class="glass rounded-2xl p-5 mb-6 brand-saucony">
+        <h3 class="font-bold text-red-300 mb-3">🎯 Assumptions & Conditions</h3>
+        <div class="grid md:grid-cols-2 gap-4 text-sm">
+            <div>
+                <p class="font-semibold text-white mb-2">Assumptions about you:</p>
+                <div class="check-grid text-slate-400">
+                    <span>✦</span><span>Saucony's last shape fits your foot well (confirmed by Azura)</span>
+                    <span>✦</span><span>You currently need mild stability for long runs but not severe pronation control</span>
+                    <span>✦</span><span>You run 3–5× per week, 30–60 km/week</span>
+                    <span>✦</span><span>Spring force training is consistent (2–3× per week plyometrics)</span>
+                    <span>✦</span><span>No current Achilles or plantar fascia injuries</span>
+                </div>
+            </div>
+            <div>
+                <p class="font-semibold text-white mb-2">Conditions to unlock each phase:</p>
+                <div class="check-grid text-slate-400">
+                    <span class="condition-met">✓</span><span><strong class="text-white">Phase 1 (Now):</strong> Can run 10K+ comfortably in Azura</span>
+                    <span class="condition-warn">⬡</span><span><strong class="text-white">Phase 2 (M4):</strong> No calf pain in 8mm shoes for 4+ weeks. Can do 20 single-leg calf raises per side</span>
+                    <span class="condition-warn">⬡</span><span><strong class="text-white">Phase 3 (M7):</strong> Ground contact time &lt;250ms. Can run sub-5:30/km for 5K. Single-leg hop test &gt;80% of height</span>
+                    <span class="condition-block">⬡</span><span><strong class="text-white">Phase 4 (M10):</strong> Can comfortably long-run in neutral shoes. Race at consistent pace without form breakdown</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4-Phase Grid -->
+    <div class="space-y-6">
+        <!-- Phase 1 -->
+        <div class="glass rounded-xl p-5">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="tag bg-blue-500/20 text-blue-300 border border-blue-500/30">Months 1–3</span>
+                <span class="text-sm font-bold text-white">Foundation</span>
+                <span class="text-xs text-slate-500 ml-auto">3 shoes in rotation</span>
+            </div>
+            <div class="grid md:grid-cols-3 gap-3">
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <div class="flex justify-between items-start mb-2"><span class="tag badge-keep text-xs">KEEP</span><span class="text-xs text-slate-600">Long Runs</span></div>
+                    <p class="font-bold text-white">Brooks Adrenaline GTS 25</p>
+                    <p class="text-xs text-slate-500 mt-1">12mm · 300g · Stability</p>
+                    <p class="text-xs text-slate-400 mt-2">Your safety net. Use for all runs &gt;15K while building tendon strength.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <div class="flex justify-between items-start mb-2"><span class="tag badge-keep text-xs">KEEP</span><span class="text-xs text-slate-600">Fast / Daily</span></div>
+                    <p class="font-bold text-white">Saucony Endorphin Azura</p>
+                    <p class="text-xs text-slate-500 mt-1">8mm · 240g · Neutral · PWRRUN PB</p>
+                    <p class="text-xs text-slate-400 mt-2">Your workhorse. Tempo, intervals, and shorter daily runs. 40mm stack protects without a plate.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-red-800/30">
+                    <div class="flex justify-between items-start mb-2"><span class="tag badge-new text-xs">ADD NEW</span><span class="text-xs text-slate-600">Easy / Recovery</span></div>
+                    <p class="font-bold text-red-300">Saucony Ride 19</p>
+                    <p class="text-xs text-slate-500 mt-1">8mm · 272g · Neutral · PWRRUN+</p>
+                    <p class="text-xs text-slate-400 mt-2">Cushioned neutral trainer. Starts training your feet for life without GuideRails. Easy-day rotation with Adrenaline.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Phase 2 -->
+        <div class="glass rounded-xl p-5">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="tag bg-green-500/20 text-green-300 border border-green-500/30">Months 4–6</span>
+                <span class="text-sm font-bold text-white">Transition</span>
+                <span class="text-xs text-slate-500 ml-auto">3–4 shoes in rotation</span>
+            </div>
+            <div class="grid md:grid-cols-3 gap-3">
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-red-800/30">
+                    <div class="flex justify-between items-start mb-2"><span class="tag badge-upgrade text-xs">UPGRADE</span><span class="text-xs text-slate-600">Long Runs</span></div>
+                    <p class="font-bold text-red-300">Saucony Guide 19</p>
+                    <p class="text-xs text-slate-500 mt-1">8mm · 280g · Light Stability</p>
+                    <p class="text-xs text-slate-400 mt-2">Replaces Adrenaline. Gentle medial post, same Saucony fit. Your ankles are stronger → less support needed.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-red-800/30">
+                    <div class="flex justify-between items-start mb-2"><span class="tag badge-new text-xs">ADD NEW</span><span class="text-xs text-slate-600">Tempo / Workout</span></div>
+                    <p class="font-bold text-red-300">Saucony Endorphin Speed 5</p>
+                    <p class="text-xs text-slate-500 mt-1">8mm · 215g · Nylon Plate · PWRRUN PB</p>
+                    <p class="text-xs text-slate-400 mt-2">Your first plated shoe. The nylon plate amplifies your developing spring force without being overly aggressive.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <div class="flex justify-between items-start mb-2"><span class="tag badge-keep text-xs">KEEP</span><span class="text-xs text-slate-600">Daily / Easy</span></div>
+                    <p class="font-bold text-white">Saucony Endorphin Azura</p>
+                    <p class="text-xs text-slate-500 mt-1">8mm · 240g · Neutral</p>
+                    <p class="text-xs text-slate-400 mt-2">Still your favourite daily shoe. Now rotate between Azura (easy/medium) and Speed (hard).</p>
+                </div>
+            </div>
+            <div class="mt-3 text-xs text-slate-500 bg-slate-800/30 rounded-lg p-3">
+                👋 <strong>Retiring:</strong> Brooks Adrenaline GTS 25 (demote to walks) · Saucony Ride 19 (keep as backup/recovery)
+            </div>
+        </div>
+
+        <!-- Phase 3 -->
+        <div class="glass rounded-xl p-5">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="tag bg-orange-500/20 text-orange-300 border border-orange-500/30">Months 7–9</span>
+                <span class="text-sm font-bold text-white">Acceleration</span>
+                <span class="text-xs text-slate-500 ml-auto">4 shoes in rotation</span>
+            </div>
+            <div class="grid md:grid-cols-4 gap-3">
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-red-800/30">
+                    <div class="flex justify-between items-start mb-2"><span class="tag badge-race text-xs">RACE</span></div>
+                    <p class="font-bold text-red-300">Endorphin Elite 2</p>
+                    <p class="text-xs text-slate-500 mt-1">8mm · 198g · Carbon · PWRRUN HG</p>
+                    <p class="text-xs text-slate-400 mt-2">Race day + key workouts. Carbon plate meets your strong spring.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <div class="flex justify-between items-start mb-2"><span class="tag badge-keep text-xs">WORKOUT</span></div>
+                    <p class="font-bold text-white">Endorphin Speed 5</p>
+                    <p class="text-xs text-slate-500 mt-1">8mm · 215g · Nylon Plate</p>
+                    <p class="text-xs text-slate-400 mt-2">Workhorse for all structured sessions.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-red-800/30">
+                    <div class="flex justify-between items-start mb-2"><span class="tag badge-upgrade text-xs">DAILY</span></div>
+                    <p class="font-bold text-red-300">Saucony Kinvara 16</p>
+                    <p class="text-xs text-slate-500 mt-1">4mm · 215g · Neutral · Light</p>
+                    <p class="text-xs text-slate-400 mt-2">Low-drop legend. Rewards your now-strong Achilles spring. Replaces Azura as primary daily.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <div class="flex justify-between items-start mb-2"><span class="tag badge-keep text-xs">RECOVERY</span></div>
+                    <p class="font-bold text-white">Saucony Guide 19</p>
+                    <p class="text-xs text-slate-500 mt-1">8mm · 280g · Light Stability</p>
+                    <p class="text-xs text-slate-400 mt-2">Recovery runs + post-race. Gentle support on tired legs.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Phase 4 -->
+        <div class="glass rounded-xl p-5">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="tag bg-purple-500/20 text-purple-300 border border-purple-500/30">Months 10–12</span>
+                <span class="text-sm font-bold text-white">Peak Performance</span>
+            </div>
+            <div class="grid md:grid-cols-4 gap-3">
+                <div class="shoe-card bg-red-950/30 rounded-xl p-4 border border-red-700/40">
+                    <p class="text-xs text-purple-300 font-bold mb-1">🏆 RACE DAY</p>
+                    <p class="font-bold text-white">Endorphin Elite 2</p>
+                    <p class="text-xs text-slate-500">Carbon · 198g · 5K–Half Marathon</p>
+                </div>
+                <div class="shoe-card bg-red-950/30 rounded-xl p-4 border border-red-700/40">
+                    <p class="text-xs text-orange-300 font-bold mb-1">🔥 WORKOUTS</p>
+                    <p class="font-bold text-white">Endorphin Speed 5</p>
+                    <p class="text-xs text-slate-500">Nylon plate · 215g · Tempo/Intervals</p>
+                </div>
+                <div class="shoe-card bg-red-950/30 rounded-xl p-4 border border-red-700/40">
+                    <p class="text-xs text-green-300 font-bold mb-1">🏃 DAILY</p>
+                    <p class="font-bold text-white">Kinvara 16</p>
+                    <p class="text-xs text-slate-500">4mm · 215g · Easy/Long runs</p>
+                </div>
+                <div class="shoe-card bg-red-950/30 rounded-xl p-4 border border-red-700/40">
+                    <p class="text-xs text-blue-300 font-bold mb-1">🧘 RECOVERY</p>
+                    <p class="font-bold text-white">Guide 19</p>
+                    <p class="text-xs text-slate-500">Light stability · Recovery days</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Drop Progression -->
+    <div class="mt-4 bg-red-900/10 border border-red-800/20 rounded-xl p-4 text-sm">
+        <strong class="text-red-300">📉 Drop journey:</strong>
+        <span class="text-slate-400">12mm (Adrenaline) → 8mm (Azura/Guide/Speed) → 4mm (Kinvara) · Weight: 300g → 240g → 215g → 198g</span>
+    </div>
+</section>
+
+
+<!-- ================================================================ -->
+<!-- SCENARIO 2: BROOKS EVOLUTION -->
+<!-- ================================================================ -->
+<section id="scenario-2" class="mt-20">
+    <div class="flex items-center gap-3 mb-2">
+        <div class="w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center text-lg">🔵</div>
+        <div>
+            <span class="tag bg-blue-500/20 text-blue-300 border border-blue-500/30">Scenario 2</span>
+            <h2 class="text-2xl font-extrabold text-white mt-1">The Brooks Evolution</h2>
+        </div>
+    </div>
+    <p class="text-slate-400 text-sm mb-6">You already know Brooks from the Adrenaline. Explore their increasingly aggressive speed lineup: Ghost → Hyperion → Hyperion Elite.</p>
+
+    <div class="glass rounded-2xl p-5 mb-6 brand-brooks">
+        <h3 class="font-bold text-blue-300 mb-3">🎯 Assumptions & Conditions</h3>
+        <div class="grid md:grid-cols-2 gap-4 text-sm">
+            <div>
+                <p class="font-semibold text-white mb-2">Assumptions about you:</p>
+                <div class="check-grid text-slate-400">
+                    <span>✦</span><span>You prefer a firmer, more structured ride over soft/plush</span>
+                    <span>✦</span><span>Brooks Adrenaline fits your foot well (width, heel cup)</span>
+                    <span>✦</span><span>You like the "road feel" and guidance system of Brooks</span>
+                    <span>✦</span><span>Budget allows for premium shoes (Hyperion Elite 5 = ~€275)</span>
+                    <span>✦</span><span>You run on paved roads primarily</span>
+                </div>
+            </div>
+            <div>
+                <p class="font-semibold text-white mb-2">Conditions to unlock each phase:</p>
+                <div class="check-grid text-slate-400">
+                    <span class="condition-met">✓</span><span><strong class="text-white">Phase 1:</strong> Comfortable in Adrenaline for 15K+</span>
+                    <span class="condition-warn">⬡</span><span><strong class="text-white">Phase 2:</strong> Can run 30 min in neutral shoe without knee/ankle issues. Pronation is mild, not structural</span>
+                    <span class="condition-warn">⬡</span><span><strong class="text-white">Phase 3:</strong> 5K pace &lt;5:15/km. Spring force allows sub-230ms ground contact. Running 40+ km/week consistently</span>
+                    <span class="condition-block">⬡</span><span><strong class="text-white">Phase 4:</strong> Can hold race pace for 10K without form collapse. Cadence &gt;175 spm. Active racing</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="space-y-6">
+        <div class="glass rounded-xl p-5">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="tag bg-blue-500/20 text-blue-300 border border-blue-500/30">Months 1–3</span>
+                <span class="text-sm font-bold text-white">Foundation</span>
+            </div>
+            <div class="grid md:grid-cols-3 gap-3">
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-keep text-xs mb-2">KEEP</span>
+                    <p class="font-bold text-white">Brooks Adrenaline GTS 25</p>
+                    <p class="text-xs text-slate-500">12mm · 300g · Stability · Long runs</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-keep text-xs mb-2">KEEP</span>
+                    <p class="font-bold text-white">Saucony Endorphin Azura</p>
+                    <p class="text-xs text-slate-500">8mm · 240g · Fast runs (keep for now)</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-blue-800/30">
+                    <span class="tag badge-new text-xs mb-2">ADD NEW</span>
+                    <p class="font-bold text-blue-300">Brooks Ghost 17</p>
+                    <p class="text-xs text-slate-500">12mm · 280g · Neutral · DNA LOFT v2</p>
+                    <p class="text-xs text-slate-400 mt-2">Same drop as Adrenaline but neutral. Training wheels off for stability. Buttery smooth transitions.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass rounded-xl p-5">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="tag bg-green-500/20 text-green-300 border border-green-500/30">Months 4–6</span>
+                <span class="text-sm font-bold text-white">Transition to Speed</span>
+            </div>
+            <div class="grid md:grid-cols-3 gap-3">
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-blue-800/30">
+                    <span class="tag badge-upgrade text-xs mb-2">UPGRADE</span>
+                    <p class="font-bold text-blue-300">Brooks Hyperion GTS 2</p>
+                    <p class="text-xs text-slate-500">8mm · 240g · Light Stability · DNA FLASH</p>
+                    <p class="text-xs text-slate-400 mt-2">Fast stability shoe — rare combo. Replaces Adrenaline for runners who still want mild guidance at speed.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-blue-800/30">
+                    <span class="tag badge-new text-xs mb-2">ADD NEW</span>
+                    <p class="font-bold text-blue-300">Brooks Hyperion Max 3</p>
+                    <p class="text-xs text-slate-500">8mm · 235g · Neutral · DNA FLASH · Nitrogen-infused</p>
+                    <p class="text-xs text-slate-400 mt-2">Super trainer. High stack, springy foam. Long runs + tempo in a neutral package. Your Azura replacement.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-keep text-xs mb-2">EASY DAYS</span>
+                    <p class="font-bold text-white">Brooks Ghost 17</p>
+                    <p class="text-xs text-slate-500">12mm · 280g · Recovery/Easy</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass rounded-xl p-5">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="tag bg-orange-500/20 text-orange-300 border border-orange-500/30">Months 7–9</span>
+                <span class="text-sm font-bold text-white">Speed Unlocked</span>
+            </div>
+            <div class="grid md:grid-cols-4 gap-3">
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-blue-800/30">
+                    <span class="tag badge-race text-xs mb-1">RACE</span>
+                    <p class="font-bold text-blue-300">Brooks Hyperion Elite 5</p>
+                    <p class="text-xs text-slate-500">8mm · 195g · Carbon · DNA GOLD</p>
+                    <p class="text-xs text-slate-400 mt-1">Brooks' best super shoe. Carbon plate + DNA GOLD foam = elite energy return.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-keep text-xs mb-1">WORKOUT</span>
+                    <p class="font-bold text-white">Hyperion Max 3</p>
+                    <p class="text-xs text-slate-500">8mm · 235g · Tempo/Long</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-blue-800/30">
+                    <span class="tag badge-new text-xs mb-1">DAILY</span>
+                    <p class="font-bold text-blue-300">Brooks Hyperion 3</p>
+                    <p class="text-xs text-slate-500">8mm · 205g · Neutral · Light</p>
+                    <p class="text-xs text-slate-400 mt-1">Lightweight neutral trainer. Snug fit, great road feel.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-keep text-xs mb-1">RECOVERY</span>
+                    <p class="font-bold text-white">Brooks Ghost 17</p>
+                    <p class="text-xs text-slate-500">12mm · 280g · Easy days</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass rounded-xl p-5">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="tag bg-purple-500/20 text-purple-300 border border-purple-500/30">Months 10–12</span>
+                <span class="text-sm font-bold text-white">Full Brooks Speed Rotation</span>
+            </div>
+            <div class="grid md:grid-cols-4 gap-3">
+                <div class="shoe-card bg-blue-950/30 rounded-xl p-4 border border-blue-700/40">
+                    <p class="text-xs text-purple-300 font-bold mb-1">🏆 RACE</p>
+                    <p class="font-bold text-white">Hyperion Elite 5</p>
+                    <p class="text-xs text-slate-500">Carbon · 195g</p>
+                </div>
+                <div class="shoe-card bg-blue-950/30 rounded-xl p-4 border border-blue-700/40">
+                    <p class="text-xs text-orange-300 font-bold mb-1">🔥 WORKOUT</p>
+                    <p class="font-bold text-white">Hyperion Max 3</p>
+                    <p class="text-xs text-slate-500">Super trainer · 235g</p>
+                </div>
+                <div class="shoe-card bg-blue-950/30 rounded-xl p-4 border border-blue-700/40">
+                    <p class="text-xs text-green-300 font-bold mb-1">🏃 DAILY</p>
+                    <p class="font-bold text-white">Hyperion 3</p>
+                    <p class="text-xs text-slate-500">Light neutral · 205g</p>
+                </div>
+                <div class="shoe-card bg-blue-950/30 rounded-xl p-4 border border-blue-700/40">
+                    <p class="text-xs text-blue-300 font-bold mb-1">🧘 RECOVERY</p>
+                    <p class="font-bold text-white">Ghost 17</p>
+                    <p class="text-xs text-slate-500">Cushioned · 280g</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-4 bg-blue-900/10 border border-blue-800/20 rounded-xl p-4 text-sm">
+        <strong class="text-blue-300">📉 Drop journey:</strong>
+        <span class="text-slate-400">12mm (Adrenaline/Ghost) → 8mm (entire Hyperion line). Brooks keeps consistent 8mm across speed shoes. Weight: 300g → 280g → 235g → 195g</span>
+    </div>
+</section>
+
+
+<!-- ================================================================ -->
+<!-- SCENARIO 3: HOKA COMFORT PATH -->
+<!-- ================================================================ -->
+<section id="scenario-3" class="mt-20">
+    <div class="flex items-center gap-3 mb-2">
+        <div class="w-10 h-10 rounded-full bg-yellow-500/20 flex items-center justify-center text-lg">🟡</div>
+        <div>
+            <span class="tag bg-yellow-500/20 text-yellow-300 border border-yellow-500/30">Scenario 3</span>
+            <h2 class="text-2xl font-extrabold text-white mt-1">The Hoka Comfort Path</h2>
+        </div>
+    </div>
+    <p class="text-slate-400 text-sm mb-6">Hoka's meta-rocker geometry and max cushion protect joints while your spring force develops. The rocker acts like training wheels for a midfoot strike.</p>
+
+    <div class="glass rounded-2xl p-5 mb-6 brand-hoka">
+        <h3 class="font-bold text-yellow-300 mb-3">🎯 Assumptions & Conditions</h3>
+        <div class="grid md:grid-cols-2 gap-4 text-sm">
+            <div>
+                <p class="font-semibold text-white mb-2">Assumptions about you:</p>
+                <div class="check-grid text-slate-400">
+                    <span>✦</span><span>You value joint protection — knees, hips, or back take a beating</span>
+                    <span>✦</span><span>You like the idea of max cushion without heavy shoes</span>
+                    <span>✦</span><span>Hoka's meta-rocker technology appeals to you (forward propulsion)</span>
+                    <span>✦</span><span>You may be slightly heavier (80+ kg) or run on hard surfaces</span>
+                    <span>✦</span><span>Willing to try a completely new brand</span>
+                </div>
+            </div>
+            <div>
+                <p class="font-semibold text-white mb-2">Conditions to unlock each phase:</p>
+                <div class="check-grid text-slate-400">
+                    <span class="condition-met">✓</span><span><strong class="text-white">Phase 1:</strong> Go to a running store and try Hoka Clifton 10 — confirm the rocker geometry feels natural</span>
+                    <span class="condition-warn">⬡</span><span><strong class="text-white">Phase 2:</strong> 6+ weeks running in Hoka without hip flexor or shin issues. Comfortable at 8+ km in Clifton</span>
+                    <span class="condition-warn">⬡</span><span><strong class="text-white">Phase 3:</strong> Cadence &gt;170 spm. Can sustain 5:30/km for 20 min. Spring force supports lighter shoes</span>
+                    <span class="condition-block">⬡</span><span><strong class="text-white">Phase 4:</strong> Racing regularly. Tempo pace under 5:00/km. Ground contact &lt;240ms</span>
+                </div>
+            </div>
+        </div>
+        <div class="mt-3 bg-yellow-900/20 border border-yellow-800/30 rounded-lg p-3 text-xs text-slate-400">
+            <strong class="text-yellow-300">⚠️ Important:</strong> Hoka uses a meta-rocker that "rolls" you forward. This is a <em>very different feel</em> from Brooks or Saucony. Some runners love it instantly, others need 2–3 weeks to adapt. The rocker helps teach midfoot striking — beneficial for spring force development — but may feel unstable initially.
+        </div>
+    </div>
+
+    <div class="space-y-6">
+        <div class="glass rounded-xl p-5">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="tag bg-blue-500/20 text-blue-300 border border-blue-500/30">Months 1–3</span>
+                <span class="text-sm font-bold text-white">Introduction to Hoka</span>
+            </div>
+            <div class="grid md:grid-cols-3 gap-3">
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-keep text-xs mb-2">KEEP</span>
+                    <p class="font-bold text-white">Brooks Adrenaline GTS 25</p>
+                    <p class="text-xs text-slate-500">12mm · 300g · Safety net for long runs</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-keep text-xs mb-2">KEEP</span>
+                    <p class="font-bold text-white">Saucony Endorphin Azura</p>
+                    <p class="text-xs text-slate-500">8mm · 240g · Fast runs (keep while adapting)</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-yellow-800/30">
+                    <span class="tag badge-new text-xs mb-2">ADD NEW</span>
+                    <p class="font-bold text-yellow-300">Hoka Clifton 10</p>
+                    <p class="text-xs text-slate-500">5mm · 248g · Neutral · Max Cushion</p>
+                    <p class="text-xs text-slate-400 mt-2">The perfect intro to Hoka. Light for its cushion level. Meta-rocker teaches forward lean. Use for easy/medium runs.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass rounded-xl p-5">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="tag bg-green-500/20 text-green-300 border border-green-500/30">Months 4–6</span>
+                <span class="text-sm font-bold text-white">Full Hoka Transition</span>
+            </div>
+            <div class="grid md:grid-cols-3 gap-3">
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-yellow-800/30">
+                    <span class="tag badge-upgrade text-xs mb-2">LONG RUNS</span>
+                    <p class="font-bold text-yellow-300">Hoka Arahi 8</p>
+                    <p class="text-xs text-slate-500">5mm · 270g · Light Stability · J-Frame</p>
+                    <p class="text-xs text-slate-400 mt-2">Hoka's stability shoe. J-Frame guides without rigidity. Replaces Adrenaline. Max cushion protects on long efforts.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-yellow-800/30">
+                    <span class="tag badge-new text-xs mb-2">TEMPO / WORKOUT</span>
+                    <p class="font-bold text-yellow-300">Hoka Mach 7</p>
+                    <p class="text-xs text-slate-500">5mm · 215g · Neutral · PEBA foam</p>
+                    <p class="text-xs text-slate-400 mt-2">Lightweight, responsive, bouncy. PEBA-blend foam returns energy like a plated shoe — without the plate. Perfect for spring force runners.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-keep text-xs mb-2">DAILY</span>
+                    <p class="font-bold text-white">Hoka Clifton 10</p>
+                    <p class="text-xs text-slate-500">5mm · 248g · Easy days</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass rounded-xl p-5">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="tag bg-orange-500/20 text-orange-300 border border-orange-500/30">Months 7–9</span>
+                <span class="text-sm font-bold text-white">Speed Phase</span>
+            </div>
+            <div class="grid md:grid-cols-4 gap-3">
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-yellow-800/30">
+                    <span class="tag badge-race text-xs mb-1">RACE</span>
+                    <p class="font-bold text-yellow-300">Hoka Rocket X 3</p>
+                    <p class="text-xs text-slate-500">5mm · 210g · Carbon · PEBA</p>
+                    <p class="text-xs text-slate-400 mt-1">Carbon-plated racer. Aggressive rocker + plate + your spring = explosive speed.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-yellow-800/30">
+                    <span class="tag badge-new text-xs mb-1">DAILY</span>
+                    <p class="font-bold text-yellow-300">Hoka Skyflow</p>
+                    <p class="text-xs text-slate-500">5mm · 230g · Neutral · Premium</p>
+                    <p class="text-xs text-slate-400 mt-1">Premium daily trainer. Soft yet responsive. Replaces Clifton as your go-to.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-keep text-xs mb-1">WORKOUT</span>
+                    <p class="font-bold text-white">Hoka Mach 7</p>
+                    <p class="text-xs text-slate-500">5mm · 215g · Tempo/Intervals</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-keep text-xs mb-1">RECOVERY</span>
+                    <p class="font-bold text-white">Hoka Clifton 10</p>
+                    <p class="text-xs text-slate-500">5mm · 248g · Recovery</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass rounded-xl p-5">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="tag bg-purple-500/20 text-purple-300 border border-purple-500/30">Months 10–12</span>
+                <span class="text-sm font-bold text-white">Full Hoka Speed Rotation</span>
+            </div>
+            <div class="grid md:grid-cols-4 gap-3">
+                <div class="shoe-card bg-yellow-950/30 rounded-xl p-4 border border-yellow-700/40">
+                    <p class="text-xs text-purple-300 font-bold mb-1">🏆 RACE</p>
+                    <p class="font-bold text-white">Rocket X 3</p>
+                    <p class="text-xs text-slate-500">Carbon · 210g</p>
+                </div>
+                <div class="shoe-card bg-yellow-950/30 rounded-xl p-4 border border-yellow-700/40">
+                    <p class="text-xs text-orange-300 font-bold mb-1">🔥 WORKOUT</p>
+                    <p class="font-bold text-white">Mach 7</p>
+                    <p class="text-xs text-slate-500">PEBA · 215g</p>
+                </div>
+                <div class="shoe-card bg-yellow-950/30 rounded-xl p-4 border border-yellow-700/40">
+                    <p class="text-xs text-green-300 font-bold mb-1">🏃 DAILY</p>
+                    <p class="font-bold text-white">Skyflow</p>
+                    <p class="text-xs text-slate-500">Premium · 230g</p>
+                </div>
+                <div class="shoe-card bg-yellow-950/30 rounded-xl p-4 border border-yellow-700/40">
+                    <p class="text-xs text-blue-300 font-bold mb-1">🧘 RECOVERY</p>
+                    <p class="font-bold text-white">Clifton 10</p>
+                    <p class="text-xs text-slate-500">Max cushion · 248g</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-4 bg-yellow-900/10 border border-yellow-800/20 rounded-xl p-4 text-sm">
+        <strong class="text-yellow-300">📉 Drop journey:</strong>
+        <span class="text-slate-400">12mm (Adrenaline) → 5mm (all Hoka). Hoka standardises at 5mm — a moderate drop that naturally encourages midfoot strike. Weight: 300g → 248g → 215g → 210g</span>
+    </div>
+</section>
+
+
+<!-- ================================================================ -->
+<!-- SCENARIO 4: BEST-OF-BREED MIX -->
+<!-- ================================================================ -->
+<section id="scenario-4" class="mt-20">
+    <div class="flex items-center gap-3 mb-2">
+        <div class="w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center text-lg">🟣</div>
+        <div>
+            <span class="tag bg-purple-500/20 text-purple-300 border border-purple-500/30">Scenario 4</span>
+            <h2 class="text-2xl font-extrabold text-white mt-1">The Best-of-Breed Mix</h2>
+        </div>
+    </div>
+    <p class="text-slate-400 text-sm mb-6">Performance over brand loyalty. Pick the best shoe per role: Hoka for cushion, Saucony for tempo, Brooks for racing. The dream rotation.</p>
+
+    <div class="glass rounded-2xl p-5 mb-6 brand-mix">
+        <h3 class="font-bold text-purple-300 mb-3">🎯 Assumptions & Conditions</h3>
+        <div class="grid md:grid-cols-2 gap-4 text-sm">
+            <div>
+                <p class="font-semibold text-white mb-2">Assumptions about you:</p>
+                <div class="check-grid text-slate-400">
+                    <span>✦</span><span>Open to trying different brands for different purposes</span>
+                    <span>✦</span><span>Your feet are "average" width — no brand is impossible to fit</span>
+                    <span>✦</span><span>You prioritize performance per shoe role over brand consistency</span>
+                    <span>✦</span><span>Higher budget: maintaining 4 shoes across 3 brands</span>
+                    <span>✦</span><span>You enjoy testing gear and finding optimal combinations</span>
+                </div>
+            </div>
+            <div>
+                <p class="font-semibold text-white mb-2">Conditions to unlock each phase:</p>
+                <div class="check-grid text-slate-400">
+                    <span class="condition-met">✓</span><span><strong class="text-white">Phase 1:</strong> Willingness to visit a store and test all 3 brands</span>
+                    <span class="condition-warn">⬡</span><span><strong class="text-white">Phase 2:</strong> Confirmed fit in both Saucony and your secondary brand. No blisters/hotspots after 50km</span>
+                    <span class="condition-warn">⬡</span><span><strong class="text-white">Phase 3:</strong> Running 45+ km/week. Can handle 4-shoe rotation logistics. Spring force well developed</span>
+                    <span class="condition-block">⬡</span><span><strong class="text-white">Phase 4:</strong> Racing actively. Know your feet well enough to buy racing shoes confidently</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="space-y-6">
+        <div class="glass rounded-xl p-5">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="tag bg-blue-500/20 text-blue-300 border border-blue-500/30">Months 1–3</span>
+                <span class="text-sm font-bold text-white">Test & Build</span>
+            </div>
+            <div class="grid md:grid-cols-3 gap-3">
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-keep text-xs mb-2">KEEP</span>
+                    <p class="font-bold text-white">Brooks Adrenaline GTS 25 <span class="text-xs text-blue-400">[B]</span></p>
+                    <p class="text-xs text-slate-500">Long runs · Stability</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-keep text-xs mb-2">KEEP</span>
+                    <p class="font-bold text-white">Saucony Endorphin Azura <span class="text-xs text-red-400">[S]</span></p>
+                    <p class="text-xs text-slate-500">Fast runs · Daily</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-yellow-800/30">
+                    <span class="tag badge-new text-xs mb-2">ADD NEW</span>
+                    <p class="font-bold text-yellow-300">Hoka Clifton 10 <span class="text-xs text-yellow-400">[H]</span></p>
+                    <p class="text-xs text-slate-500">5mm · 248g · Easy/Recovery</p>
+                    <p class="text-xs text-slate-400 mt-2">Test the Hoka ecosystem. Max cushion for recovery. Learn the rocker.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass rounded-xl p-5">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="tag bg-green-500/20 text-green-300 border border-green-500/30">Months 4–6</span>
+                <span class="text-sm font-bold text-white">Optimise Each Role</span>
+            </div>
+            <div class="grid md:grid-cols-4 gap-3">
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-yellow-800/30">
+                    <span class="tag badge-upgrade text-xs mb-1">LONG RUN</span>
+                    <p class="font-bold text-yellow-300">Hoka Arahi 8 <span class="text-xs">[H]</span></p>
+                    <p class="text-xs text-slate-500">5mm · 270g · Stability · Max Cushion</p>
+                    <p class="text-xs text-slate-400 mt-1">Replaces Adrenaline. Hoka's J-Frame + rocker = smooth, protected long runs.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-red-800/30">
+                    <span class="tag badge-new text-xs mb-1">TEMPO</span>
+                    <p class="font-bold text-red-300">Saucony Endorphin Speed 5 <span class="text-xs">[S]</span></p>
+                    <p class="text-xs text-slate-500">8mm · 215g · Nylon Plate</p>
+                    <p class="text-xs text-slate-400 mt-1">Best tempo shoe in running. Your Saucony fit + plated propulsion.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-keep text-xs mb-1">DAILY</span>
+                    <p class="font-bold text-white">Saucony Endorphin Azura <span class="text-xs text-red-400">[S]</span></p>
+                    <p class="text-xs text-slate-500">8mm · 240g</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-keep text-xs mb-1">RECOVERY</span>
+                    <p class="font-bold text-white">Hoka Clifton 10 <span class="text-xs text-yellow-400">[H]</span></p>
+                    <p class="text-xs text-slate-500">5mm · 248g</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass rounded-xl p-5">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="tag bg-orange-500/20 text-orange-300 border border-orange-500/30">Months 7–9</span>
+                <span class="text-sm font-bold text-white">Performance Peak — Multi-Brand</span>
+            </div>
+            <div class="grid md:grid-cols-4 gap-3">
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-blue-800/30">
+                    <span class="tag badge-race text-xs mb-1">RACE</span>
+                    <p class="font-bold text-blue-300">Brooks Hyperion Elite 5 <span class="text-xs">[B]</span></p>
+                    <p class="text-xs text-slate-500">8mm · 195g · Carbon · DNA GOLD</p>
+                    <p class="text-xs text-slate-400 mt-1">Lightest, fastest shoe in this guide. Brooks' carbon racer comes home.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-red-800/30">
+                    <span class="tag badge-keep text-xs mb-1">WORKOUT</span>
+                    <p class="font-bold text-red-300">Saucony Endorphin Speed 5 <span class="text-xs">[S]</span></p>
+                    <p class="text-xs text-slate-500">8mm · 215g · Nylon Plate</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-yellow-800/30">
+                    <span class="tag badge-new text-xs mb-1">DAILY</span>
+                    <p class="font-bold text-yellow-300">Hoka Mach 7 <span class="text-xs">[H]</span></p>
+                    <p class="text-xs text-slate-500">5mm · 215g · PEBA · Responsive</p>
+                    <p class="text-xs text-slate-400 mt-1">Replaces Azura as daily. Lighter, springier, rocker-assisted.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-keep text-xs mb-1">RECOVERY</span>
+                    <p class="font-bold text-white">Hoka Clifton 10 <span class="text-xs text-yellow-400">[H]</span></p>
+                    <p class="text-xs text-slate-500">248g · Max Cushion</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass rounded-xl p-5">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="tag bg-purple-500/20 text-purple-300 border border-purple-500/30">Months 10–12</span>
+                <span class="text-sm font-bold text-white">Dream Rotation</span>
+            </div>
+            <div class="grid md:grid-cols-4 gap-3">
+                <div class="shoe-card bg-purple-950/30 rounded-xl p-4 border border-purple-700/40">
+                    <p class="text-xs text-purple-300 font-bold mb-1">🏆 RACE · <span class="text-blue-400">Brooks</span></p>
+                    <p class="font-bold text-white">Hyperion Elite 5</p>
+                    <p class="text-xs text-slate-500">Carbon · 195g · Fastest</p>
+                </div>
+                <div class="shoe-card bg-purple-950/30 rounded-xl p-4 border border-purple-700/40">
+                    <p class="text-xs text-orange-300 font-bold mb-1">🔥 WORKOUT · <span class="text-red-400">Saucony</span></p>
+                    <p class="font-bold text-white">Endorphin Speed 5</p>
+                    <p class="text-xs text-slate-500">Nylon plate · Best tempo shoe</p>
+                </div>
+                <div class="shoe-card bg-purple-950/30 rounded-xl p-4 border border-purple-700/40">
+                    <p class="text-xs text-green-300 font-bold mb-1">🏃 DAILY · <span class="text-yellow-400">Hoka</span></p>
+                    <p class="font-bold text-white">Mach 7</p>
+                    <p class="text-xs text-slate-500">PEBA · Light · Rocker</p>
+                </div>
+                <div class="shoe-card bg-purple-950/30 rounded-xl p-4 border border-purple-700/40">
+                    <p class="text-xs text-blue-300 font-bold mb-1">🧘 RECOVERY · <span class="text-yellow-400">Hoka</span></p>
+                    <p class="font-bold text-white">Clifton 10</p>
+                    <p class="text-xs text-slate-500">Max cushion · Gentle</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-4 bg-purple-900/10 border border-purple-800/20 rounded-xl p-4 text-sm">
+        <strong class="text-purple-300">🧠 Logic:</strong>
+        <span class="text-slate-400">Hoka = best cushion/recovery (rocker helps tired legs). Saucony = best tempo (Speed 5 is the G.O.A.T.). Brooks = best carbon racer (Elite 5 is exceptionally light at 195g). Each brand's strength deployed where it matters most.</span>
+    </div>
+</section>
+
+
+<!-- ================================================================ -->
+<!-- SCENARIO 5: CAUTIOUS BUILDER -->
+<!-- ================================================================ -->
+<section id="scenario-5" class="mt-20">
+    <div class="flex items-center gap-3 mb-2">
+        <div class="w-10 h-10 rounded-full bg-teal-500/20 flex items-center justify-center text-lg">🟢</div>
+        <div>
+            <span class="tag bg-teal-500/20 text-teal-300 border border-teal-500/30">Scenario 5</span>
+            <h2 class="text-2xl font-extrabold text-white mt-1">The Cautious Builder</h2>
+        </div>
+    </div>
+    <p class="text-slate-400 text-sm mb-6">Slow, safe, injury-proof progression. Stability stays in the rotation all 12 months. You never fully drop support — you graduate it.</p>
+
+    <div class="glass rounded-2xl p-5 mb-6 border border-teal-800/30">
+        <h3 class="font-bold text-teal-300 mb-3">🎯 Assumptions & Conditions</h3>
+        <div class="grid md:grid-cols-2 gap-4 text-sm">
+            <div>
+                <p class="font-semibold text-white mb-2">This scenario is for you if:</p>
+                <div class="check-grid text-slate-400">
+                    <span>✦</span><span>You have a history of running injuries (shin splints, IT band, plantar fasciitis)</span>
+                    <span>✦</span><span>Your pronation is moderate, not just mild</span>
+                    <span>✦</span><span>You're over 40 and/or over 85 kg</span>
+                    <span>✦</span><span>Spring force training progress is slower than expected</span>
+                    <span>✦</span><span>You run for health/longevity, not purely for race times</span>
+                    <span>✦</span><span>You'd rather be 10% slower than injured for 6 weeks</span>
+                </div>
+            </div>
+            <div>
+                <p class="font-semibold text-white mb-2">Phase gates (conservative):</p>
+                <div class="check-grid text-slate-400">
+                    <span class="condition-met">✓</span><span><strong class="text-white">Phase 1:</strong> Zero pain in any current shoes for 8+ weeks</span>
+                    <span class="condition-warn">⬡</span><span><strong class="text-white">Phase 2:</strong> 8 weeks pain-free in neutral shoe for runs up to 8K. No flare-ups after plyometrics</span>
+                    <span class="condition-warn">⬡</span><span><strong class="text-white">Phase 3:</strong> 3+ months pain-free. Can do 25 single-leg calf raises. Physio/coach confirms readiness</span>
+                    <span class="condition-warn">⬡</span><span><strong class="text-white">Phase 4:</strong> 6+ months in lighter shoes without relapse. Stability shoe only for recovery. May take 15–18 months total</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="space-y-6">
+        <div class="glass rounded-xl p-5">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="tag bg-blue-500/20 text-blue-300 border border-blue-500/30">Months 1–4</span>
+                <span class="text-sm font-bold text-white">Extended Foundation</span>
+                <span class="text-xs text-teal-400 ml-2">(longer than other scenarios)</span>
+            </div>
+            <div class="grid md:grid-cols-3 gap-3">
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-keep text-xs mb-2">KEEP</span>
+                    <p class="font-bold text-white">Brooks Adrenaline GTS 25</p>
+                    <p class="text-xs text-slate-400 mt-1">Still your primary long run shoe. No rush to leave.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-keep text-xs mb-2">KEEP</span>
+                    <p class="font-bold text-white">Saucony Endorphin Azura</p>
+                    <p class="text-xs text-slate-400 mt-1">Shorter fast runs only (&lt;10K). Monitor calves and Achilles carefully.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-teal-800/30">
+                    <span class="tag badge-new text-xs mb-2">ADD NEW</span>
+                    <p class="font-bold text-teal-300">Hoka Arahi 8</p>
+                    <p class="text-xs text-slate-500">5mm · 270g · Light Stability</p>
+                    <p class="text-xs text-slate-400 mt-2">A second stability shoe at lower drop. Tests how your feet handle 5mm vs 12mm. Max cushion protects joints.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass rounded-xl p-5">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="tag bg-green-500/20 text-green-300 border border-green-500/30">Months 5–8</span>
+                <span class="text-sm font-bold text-white">Gradual Neutral Introduction</span>
+            </div>
+            <div class="grid md:grid-cols-3 gap-3">
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-teal-800/30">
+                    <span class="tag badge-upgrade text-xs mb-2">LONG RUN</span>
+                    <p class="font-bold text-teal-300">Saucony Guide 19</p>
+                    <p class="text-xs text-slate-500">8mm · 280g · Light Stability</p>
+                    <p class="text-xs text-slate-400 mt-2">Saucony light stability. Familiar brand from Azura. Replaces Adrenaline only after 4+ months of dual stability.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-teal-800/30">
+                    <span class="tag badge-new text-xs mb-2">DAILY</span>
+                    <p class="font-bold text-teal-300">Saucony Ride 19</p>
+                    <p class="text-xs text-slate-500">8mm · 272g · Neutral · Cushioned</p>
+                    <p class="text-xs text-slate-400 mt-2">Your first full-neutral daily trainer. Generous cushion compensates for no stability. Short-to-medium runs only initially.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-keep text-xs mb-2">FAST</span>
+                    <p class="font-bold text-white">Saucony Endorphin Azura</p>
+                    <p class="text-xs text-slate-400 mt-2">Still your speed shoe. No plated shoes yet — spring force needs more time.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass rounded-xl p-5">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="tag bg-orange-500/20 text-orange-300 border border-orange-500/30">Months 9–12</span>
+                <span class="text-sm font-bold text-white">Careful Speed Addition</span>
+            </div>
+            <div class="grid md:grid-cols-4 gap-3">
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-teal-800/30">
+                    <span class="tag badge-new text-xs mb-1">TEMPO</span>
+                    <p class="font-bold text-teal-300">Saucony Endorphin Speed 5</p>
+                    <p class="text-xs text-slate-500">8mm · 215g · Nylon Plate</p>
+                    <p class="text-xs text-slate-400 mt-1">First plated shoe — only after 9+ months of spring training. Use for 1 session/week initially.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-keep text-xs mb-1">DAILY</span>
+                    <p class="font-bold text-white">Saucony Ride 19</p>
+                    <p class="text-xs text-slate-500">8mm · 272g · Now comfortable for all distances</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-keep text-xs mb-1">LONG RUN</span>
+                    <p class="font-bold text-white">Saucony Guide 19</p>
+                    <p class="text-xs text-slate-500">Light stability · Still useful for 20K+ runs</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-keep text-xs mb-1">RECOVERY</span>
+                    <p class="font-bold text-white">Hoka Arahi 8</p>
+                    <p class="text-xs text-slate-500">Stability + max cushion for tired days</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-4 bg-teal-900/10 border border-teal-800/20 rounded-xl p-4 text-sm">
+        <strong class="text-teal-300">🛡️ Key difference:</strong>
+        <span class="text-slate-400">Stability shoes never fully leave the rotation. No carbon racer in year 1 — that's a year-2 goal. Plated shoes only appear at month 9. The Azura stays as your speed shoe for 8+ months. Drop never goes below 5mm. This is the safest path.</span>
+    </div>
+</section>
+
+
+<!-- ================================================================ -->
+<!-- SCENARIO 6: AGGRESSIVE RACER -->
+<!-- ================================================================ -->
+<section id="scenario-6" class="mt-20">
+    <div class="flex items-center gap-3 mb-2">
+        <div class="w-10 h-10 rounded-full bg-orange-500/20 flex items-center justify-center text-lg">🟠</div>
+        <div>
+            <span class="tag bg-orange-500/20 text-orange-300 border border-orange-500/30">Scenario 6</span>
+            <h2 class="text-2xl font-extrabold text-white mt-1">The Aggressive Racer</h2>
+        </div>
+    </div>
+    <p class="text-slate-400 text-sm mb-6">Fast progression. Carbon plates by month 3. You're training hard, racing soon, and your body is adapting quickly.</p>
+
+    <div class="glass rounded-2xl p-5 mb-6 border border-orange-800/30">
+        <h3 class="font-bold text-orange-300 mb-3">🎯 Assumptions & Conditions</h3>
+        <div class="grid md:grid-cols-2 gap-4 text-sm">
+            <div>
+                <p class="font-semibold text-white mb-2">This scenario is ONLY realistic if:</p>
+                <div class="check-grid text-slate-400">
+                    <span class="condition-block">!</span><span>You're under 40, under 80 kg, no injury history</span>
+                    <span class="condition-block">!</span><span>Already running 40+ km/week consistently for 6+ months</span>
+                    <span class="condition-block">!</span><span>Spring force training 3×/week with measurable progress (e.g., hop height increasing)</span>
+                    <span class="condition-block">!</span><span>Current 5K time under 25 min and actively improving</span>
+                    <span class="condition-block">!</span><span>You have a race on the calendar within 4–6 months</span>
+                    <span class="condition-block">!</span><span>Access to a running coach or structured training plan</span>
+                </div>
+            </div>
+            <div>
+                <p class="font-semibold text-white mb-2">Phase gates (aggressive but safe):</p>
+                <div class="check-grid text-slate-400">
+                    <span class="condition-met">✓</span><span><strong class="text-white">Phase 1 (Now):</strong> Already comfortable in Azura at tempo pace for 8K+</span>
+                    <span class="condition-warn">⬡</span><span><strong class="text-white">Phase 2 (M2-3):</strong> Can do 30 single-leg calf raises. Zero calf/Achilles issues. Ground contact &lt;260ms</span>
+                    <span class="condition-warn">⬡</span><span><strong class="text-white">Phase 3 (M4-6):</strong> 5K under 23 min. Cadence &gt;178. Fully comfortable in neutral shoes for all distances</span>
+                    <span class="condition-block">⬡</span><span><strong class="text-white">Phase 4 (M7-12):</strong> Race PR set in carbon shoes. Running 50+ km/week. Coach-verified form</span>
+                </div>
+            </div>
+        </div>
+        <div class="mt-3 bg-red-900/20 border border-red-800/30 rounded-lg p-3 text-xs text-slate-400">
+            <strong class="text-red-400">⚠️ Risk Warning:</strong> This scenario has the highest injury risk. Accelerated drop reduction + plated shoes + high training load = significant stress on Achilles tendons and calves. If any of the conditions above are NOT met, use Scenario 1 or 5 instead. Speed comes from consistency, not aggression.
+        </div>
+    </div>
+
+    <div class="space-y-6">
+        <div class="glass rounded-xl p-5">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="tag bg-orange-500/20 text-orange-300 border border-orange-500/30">Months 1–3</span>
+                <span class="text-sm font-bold text-white">Rapid Transition</span>
+            </div>
+            <div class="grid md:grid-cols-4 gap-3">
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-keep text-xs mb-2">LONG/EASY</span>
+                    <p class="font-bold text-white">Saucony Endorphin Azura</p>
+                    <p class="text-xs text-slate-400">Promoted to daily workhorse. Adrenaline demoted to recovery-only.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-orange-800/30">
+                    <span class="tag badge-new text-xs mb-2">TEMPO</span>
+                    <p class="font-bold text-orange-300">Saucony Endorphin Speed 5</p>
+                    <p class="text-xs text-slate-500">8mm · 215g · Nylon Plate</p>
+                    <p class="text-xs text-slate-400 mt-1">Plated tempo shoe from month 1. Your spring force is ready.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-orange-800/30">
+                    <span class="tag badge-new text-xs mb-2">RACE</span>
+                    <p class="font-bold text-orange-300">Saucony Endorphin Pro 5</p>
+                    <p class="text-xs text-slate-500">8mm · 206g · Carbon · PWRRUN PB</p>
+                    <p class="text-xs text-slate-400 mt-1">Carbon racer by month 3. For your first target race. Slightly less aggressive than Elite — good entry point.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-retire text-xs mb-2">RECOVERY ONLY</span>
+                    <p class="font-bold text-slate-400">Brooks Adrenaline GTS 25</p>
+                    <p class="text-xs text-slate-500">Demoted immediately. Recovery walks only.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass rounded-xl p-5">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="tag bg-green-500/20 text-green-300 border border-green-500/30">Months 4–6</span>
+                <span class="text-sm font-bold text-white">Drop the Drop</span>
+            </div>
+            <div class="grid md:grid-cols-4 gap-3">
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-orange-800/30">
+                    <span class="tag badge-race text-xs mb-1">RACE</span>
+                    <p class="font-bold text-orange-300">Saucony Endorphin Elite 3</p>
+                    <p class="text-xs text-slate-500">~8mm · ~198g · Carbon · Next-gen PWRRUN HG</p>
+                    <p class="text-xs text-slate-400 mt-1">Upgrade to the top-tier racer. Maximum energy return for your now-powerful spring.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-orange-800/30">
+                    <span class="tag badge-upgrade text-xs mb-1">DAILY</span>
+                    <p class="font-bold text-orange-300">Saucony Kinvara 16</p>
+                    <p class="text-xs text-slate-500">4mm · 215g · Neutral</p>
+                    <p class="text-xs text-slate-400 mt-1">Big drop reduction: 8mm → 4mm. Your Achilles is strong enough. This is where spring force runners thrive.</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-keep text-xs mb-1">WORKOUT</span>
+                    <p class="font-bold text-white">Endorphin Speed 5</p>
+                    <p class="text-xs text-slate-500">8mm · 215g · All tempo work</p>
+                </div>
+                <div class="shoe-card bg-slate-800/50 rounded-xl p-4 border border-slate-700/50">
+                    <span class="tag badge-keep text-xs mb-1">EASY/LONG</span>
+                    <p class="font-bold text-white">Endorphin Azura</p>
+                    <p class="text-xs text-slate-500">8mm · 240g · Long runs</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass rounded-xl p-5">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="tag bg-purple-500/20 text-purple-300 border border-purple-500/30">Months 7–12</span>
+                <span class="text-sm font-bold text-white">Elite Rotation — Locked In</span>
+            </div>
+            <div class="grid md:grid-cols-4 gap-3">
+                <div class="shoe-card bg-orange-950/30 rounded-xl p-4 border border-orange-700/40">
+                    <p class="text-xs text-purple-300 font-bold mb-1">🏆 RACE</p>
+                    <p class="font-bold text-white">Endorphin Elite 3</p>
+                    <p class="text-xs text-slate-500">Carbon · ~198g · A-races</p>
+                </div>
+                <div class="shoe-card bg-orange-950/30 rounded-xl p-4 border border-orange-700/40">
+                    <p class="text-xs text-orange-300 font-bold mb-1">🔥 WORKOUT</p>
+                    <p class="font-bold text-white">Endorphin Speed 5</p>
+                    <p class="text-xs text-slate-500">Nylon plate · 215g</p>
+                </div>
+                <div class="shoe-card bg-orange-950/30 rounded-xl p-4 border border-orange-700/40">
+                    <p class="text-xs text-green-300 font-bold mb-1">🏃 DAILY</p>
+                    <p class="font-bold text-white">Kinvara 16</p>
+                    <p class="text-xs text-slate-500">4mm · 215g · Low drop life</p>
+                </div>
+                <div class="shoe-card bg-orange-950/30 rounded-xl p-4 border border-orange-700/40">
+                    <p class="text-xs text-blue-300 font-bold mb-1">🧘 LONG/EASY</p>
+                    <p class="font-bold text-white">Endorphin Azura</p>
+                    <p class="text-xs text-slate-500">8mm · 240g · Cushioned</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-4 bg-orange-900/10 border border-orange-800/20 rounded-xl p-4 text-sm">
+        <strong class="text-orange-300">⚡ Timeline:</strong>
+        <span class="text-slate-400">Carbon plates at month 3 (Pro 5), top-tier carbon at month 4–5 (Elite 3), 4mm daily by month 5. This is ~6 months faster than Scenario 5. Only for runners whose bodies can handle the load.</span>
+    </div>
+</section>
+
+
+<!-- ================================================================ -->
+<!-- GRAND COMPARISON TABLE -->
+<!-- ================================================================ -->
+<section class="mt-20 glass rounded-2xl p-6">
+    <h2 class="text-xl font-bold text-white mb-4">📊 Scenario Comparison Matrix</h2>
+    <div class="overflow-x-auto">
+        <table class="w-full text-xs">
+            <thead>
+                <tr class="text-left text-slate-500 uppercase tracking-wider border-b border-slate-700">
+                    <th class="py-3 pr-3">Criteria</th>
+                    <th class="py-3 pr-3 text-red-300">🔴 Saucony</th>
+                    <th class="py-3 pr-3 text-blue-300">🔵 Brooks</th>
+                    <th class="py-3 pr-3 text-yellow-300">🟡 Hoka</th>
+                    <th class="py-3 pr-3 text-purple-300">🟣 Mix</th>
+                    <th class="py-3 pr-3 text-teal-300">🟢 Cautious</th>
+                    <th class="py-3 text-orange-300">🟠 Aggressive</th>
+                </tr>
+            </thead>
+            <tbody class="text-slate-400">
+                <tr class="border-b border-slate-800">
+                    <td class="py-2 pr-3 font-medium text-slate-300">Injury Risk</td>
+                    <td class="pr-3">Low-Med</td><td class="pr-3">Low-Med</td><td class="pr-3">Low</td><td class="pr-3">Low-Med</td><td class="pr-3 text-green-400">Lowest</td><td class="pr-3 text-red-400">Highest</td>
+                </tr>
+                <tr class="border-b border-slate-800">
+                    <td class="py-2 pr-3 font-medium text-slate-300">First Carbon Shoe</td>
+                    <td class="pr-3">Month 7</td><td class="pr-3">Month 7</td><td class="pr-3">Month 7</td><td class="pr-3">Month 7</td><td class="pr-3">Month 13+</td><td class="pr-3 text-orange-300">Month 3</td>
+                </tr>
+                <tr class="border-b border-slate-800">
+                    <td class="py-2 pr-3 font-medium text-slate-300">Min Drop Reached</td>
+                    <td class="pr-3">4mm (Kinvara)</td><td class="pr-3">8mm (Hyperion)</td><td class="pr-3">5mm (all Hoka)</td><td class="pr-3">5mm (Hoka daily)</td><td class="pr-3">5mm (Arahi)</td><td class="pr-3">4mm (Kinvara)</td>
+                </tr>
+                <tr class="border-b border-slate-800">
+                    <td class="py-2 pr-3 font-medium text-slate-300">Brands Used</td>
+                    <td class="pr-3">1</td><td class="pr-3">1 → 1</td><td class="pr-3">1 → 1</td><td class="pr-3">3</td><td class="pr-3">2–3</td><td class="pr-3">1</td>
+                </tr>
+                <tr class="border-b border-slate-800">
+                    <td class="py-2 pr-3 font-medium text-slate-300">Total Shoes Bought</td>
+                    <td class="pr-3">5</td><td class="pr-3">5</td><td class="pr-3">5</td><td class="pr-3">5</td><td class="pr-3">5</td><td class="pr-3">5</td>
+                </tr>
+                <tr class="border-b border-slate-800">
+                    <td class="py-2 pr-3 font-medium text-slate-300">Est. Budget (€)</td>
+                    <td class="pr-3">~€750</td><td class="pr-3">~€850</td><td class="pr-3">~€800</td><td class="pr-3">~€850</td><td class="pr-3">~€680</td><td class="pr-3">~€850</td>
+                </tr>
+                <tr class="border-b border-slate-800">
+                    <td class="py-2 pr-3 font-medium text-slate-300">Spring Force Demand</td>
+                    <td class="pr-3">Medium</td><td class="pr-3">Medium</td><td class="pr-3">Medium</td><td class="pr-3">Medium-High</td><td class="pr-3 text-green-400">Low</td><td class="pr-3 text-red-400">High</td>
+                </tr>
+                <tr class="border-b border-slate-800">
+                    <td class="py-2 pr-3 font-medium text-slate-300">Best For</td>
+                    <td class="pr-3">Azura fans</td><td class="pr-3">Firm ride lovers</td><td class="pr-3">Joint protection</td><td class="pr-3">Gear optimisers</td><td class="pr-3">Injury-prone</td><td class="pr-3">Competitive</td>
+                </tr>
+                <tr>
+                    <td class="py-2 pr-3 font-medium text-slate-300">Lightest Race Shoe</td>
+                    <td class="pr-3">198g</td><td class="pr-3 text-blue-300">195g ⭐</td><td class="pr-3">210g</td><td class="pr-3 text-blue-300">195g ⭐</td><td class="pr-3">215g</td><td class="pr-3">198g</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+
+<!-- ================================================================ -->
+<!-- DECISION FLOWCHART -->
+<!-- ================================================================ -->
+<section class="mt-10 glass rounded-2xl p-6">
+    <h2 class="text-xl font-bold text-white mb-4">🔀 Which Scenario Is Right for You?</h2>
+    <div class="space-y-3 text-sm">
+        <div class="bg-slate-800/40 rounded-xl p-4">
+            <p class="text-slate-300"><strong class="text-white">❓ Do you have a history of running injuries?</strong></p>
+            <p class="text-teal-300 ml-4 mt-1">→ YES: Start with <strong>Scenario 5 (Cautious Builder)</strong></p>
+            <p class="text-slate-400 ml-4">→ NO: Continue below ↓</p>
+        </div>
+        <div class="bg-slate-800/40 rounded-xl p-4">
+            <p class="text-slate-300"><strong class="text-white">❓ Are you already running 40+ km/week with a race in 4–6 months?</strong></p>
+            <p class="text-orange-300 ml-4 mt-1">→ YES + all conditions met: <strong>Scenario 6 (Aggressive Racer)</strong></p>
+            <p class="text-slate-400 ml-4">→ NO: Continue below ↓</p>
+        </div>
+        <div class="bg-slate-800/40 rounded-xl p-4">
+            <p class="text-slate-300"><strong class="text-white">❓ Do you value brand consistency or best-in-class per role?</strong></p>
+            <p class="text-purple-300 ml-4 mt-1">→ Best-in-class: <strong>Scenario 4 (Best-of-Breed Mix)</strong></p>
+            <p class="text-slate-400 ml-4">→ Single brand: Continue below ↓</p>
+        </div>
+        <div class="bg-slate-800/40 rounded-xl p-4">
+            <p class="text-slate-300"><strong class="text-white">❓ Which brand philosophy appeals to you most?</strong></p>
+            <p class="text-red-300 ml-4 mt-1">→ Love how Saucony Azura fits: <strong>Scenario 1 (Saucony Loyalist)</strong></p>
+            <p class="text-blue-300 ml-4">→ Prefer firmer, structured ride: <strong>Scenario 2 (Brooks Evolution)</strong></p>
+            <p class="text-yellow-300 ml-4">→ Want max cushion + rocker geometry: <strong>Scenario 3 (Hoka Comfort Path)</strong></p>
+        </div>
+    </div>
+</section>
+
+
+<!-- ================================================================ -->
+<!-- SPRING FORCE READINESS CHECKLIST -->
+<!-- ================================================================ -->
+<section class="mt-10 glass rounded-2xl p-6">
+    <h2 class="text-xl font-bold text-green-300 mb-4">🧪 Spring Force Readiness Tests</h2>
+    <p class="text-sm text-slate-400 mb-4">Use these benchmarks to decide when to advance to the next phase in ANY scenario:</p>
+    <div class="grid md:grid-cols-3 gap-4 text-sm">
+        <div class="bg-slate-800/40 rounded-xl p-4">
+            <p class="font-bold text-blue-300 mb-2">Level 1 → Level 2</p>
+            <p class="text-slate-500 text-xs mb-2">Ready to drop from heavy stability to light stability/neutral</p>
+            <div class="check-grid text-slate-400 text-xs">
+                <span>☐</span><span>20× single-leg calf raises (each side)</span>
+                <span>☐</span><span>60s single-leg balance (eyes closed)</span>
+                <span>☐</span><span>4 weeks pain-free in 8mm shoes</span>
+                <span>☐</span><span>No pronation-related knee pain</span>
+            </div>
+        </div>
+        <div class="bg-slate-800/40 rounded-xl p-4">
+            <p class="font-bold text-green-300 mb-2">Level 2 → Level 3</p>
+            <p class="text-slate-500 text-xs mb-2">Ready for plated shoes and lower drops</p>
+            <div class="check-grid text-slate-400 text-xs">
+                <span>☐</span><span>30× single-leg calf raises (each side)</span>
+                <span>☐</span><span>Ground contact time &lt;250ms</span>
+                <span>☐</span><span>Cadence consistently &gt;170 spm</span>
+                <span>☐</span><span>Can hold tempo pace 20+ min without form loss</span>
+            </div>
+        </div>
+        <div class="bg-slate-800/40 rounded-xl p-4">
+            <p class="font-bold text-purple-300 mb-2">Level 3 → Level 4</p>
+            <p class="text-slate-500 text-xs mb-2">Ready for carbon racers and 4mm drop daily</p>
+            <div class="check-grid text-slate-400 text-xs">
+                <span>☐</span><span>Single-leg reactive hop &gt;80% of standing jump height</span>
+                <span>☐</span><span>Ground contact &lt;220ms at tempo pace</span>
+                <span>☐</span><span>6+ months running in neutral shoes pain-free</span>
+                <span>☐</span><span>Race-ready — can hold pace for full distance</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="mt-16 text-center text-xs text-slate-600 pb-8 space-y-2">
+    <p>Built for your spring-force journey across Brooks · Hoka · Saucony</p>
+    <p>Shoe specs based on 2025–2026 models. Upcoming models (Elite 3, Mach 7) use projected specs. Always try before you buy.</p>
+    <p class="text-slate-700">⚡ The best shoe is the one your body has earned through training.</p>
+</footer>
+
+</div>
+</body>
+</html>
